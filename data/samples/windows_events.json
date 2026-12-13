@@ -1,0 +1,8 @@
+[
+  {"timestamp":"2026-01-01T10:00:00Z","host":"lab-win01","source":"windows_security","event_id":4625,"username":"demo-user","source_ip":"192.0.2.25","message":"An account failed to log on"},
+  {"timestamp":"2026-01-01T10:00:04Z","host":"lab-win01","source":"windows_security","event_id":4625,"username":"demo-user","source_ip":"192.0.2.25","message":"An account failed to log on"},
+  {"timestamp":"2026-01-01T10:00:08Z","host":"lab-win01","source":"windows_security","event_id":4625,"username":"demo-user","source_ip":"192.0.2.25","message":"An account failed to log on"},
+  {"timestamp":"2026-01-01T10:00:12Z","host":"lab-win01","source":"windows_security","event_id":4625,"username":"demo-user","source_ip":"192.0.2.25","message":"An account failed to log on"},
+  {"timestamp":"2026-01-01T10:00:16Z","host":"lab-win01","source":"windows_security","event_id":4625,"username":"demo-user","source_ip":"192.0.2.25","message":"An account failed to log on"},
+  {"timestamp":"2026-01-01T10:01:00Z","host":"lab-win01","source":"sysmon","event_id":1,"username":"demo-user","message":"powershell.exe -EncodedCommand <redacted-demo-payload>"}
+]
